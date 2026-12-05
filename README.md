@@ -1,11 +1,10 @@
 ## Negin Noorinasab
 
-```yaml
-program:   Computer Systems Technology, Software Development and Network Engineering @ Sheridan College
-learning:  Google Cloud through Google Skills, with an eye on the Associate Cloud Engineer path
-based_in:  Toronto, Ontario
-status:    Looking for a Summer 2027 co-op (May 2027) in the GTA
-```
+Computer Systems Technology student in **Software Development and Network Engineering** at Sheridan College, based in Toronto.
+
+Currently learning Google Cloud through Google Skills, with an eye on the Associate Cloud Engineer path.
+
+**Looking for a Summer 2027 co-op (May 2027) in the GTA.**
 
 **Tech:** Java · TypeScript · Python · SQL · React · Spring Boot · AWS
 
