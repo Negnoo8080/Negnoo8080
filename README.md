@@ -27,4 +27,3 @@ I'm a Computer Systems Technology student in Software Development and Network En
 ## Contact
 
 - LinkedIn: [linkedin.com/in/negin-noorinasab](https://www.linkedin.com/in/negin-noorinasab)
-- Email: noorinas@sheridancollege.ca
