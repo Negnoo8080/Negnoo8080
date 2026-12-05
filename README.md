@@ -6,8 +6,6 @@ Currently learning Google Cloud through Google Skills, with an eye on the Associ
 
 **Looking for a Summer 2027 co-op (May 2027) in the GTA.**
 
-**Tech:** Java · TypeScript · Python · SQL · React · Spring Boot · AWS
-
 ### Featured projects
 
 | Project | What it is |
