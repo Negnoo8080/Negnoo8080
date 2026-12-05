@@ -1,12 +1,14 @@
-## Negin Noorinasab
+# Negin Noorinasab
 
-Computer Systems Technology student in **Software Development and Network Engineering** at Sheridan College, based in Toronto.
+### Computer Systems Technology student in Software Development and Network Engineering at Sheridan College, based in Toronto.
 
-Currently learning Google Cloud through Google Skills, with an eye on the Associate Cloud Engineer path.
+### Currently learning Google Cloud through Google Skills, with an eye on the Associate Cloud Engineer path.
 
-**Looking for a Summer 2027 co-op (May 2027) in the GTA.**
+### Looking for a Summer 2027 co-op (May 2027) in the Greater Toronto Area.
 
-### Featured projects
+<br>
+
+#### Featured projects
 
 | Project | What it is |
 |---|---|
@@ -17,6 +19,6 @@ Currently learning Google Cloud through Google Skills, with an eye on the Associ
 | [aws-cloud-labs](https://github.com/Negnoo8080/aws-cloud-labs) | AWS labs: EC2, custom VPC and S3 bucket policies |
 | [react-native-expo-apps](https://github.com/Negnoo8080/react-native-expo-apps) | React Native apps with forms and input validation |
 
-### Contact
+#### Contact
 
 [LinkedIn](https://www.linkedin.com/in/negin-noorinasab) · noorinas@sheridancollege.ca
