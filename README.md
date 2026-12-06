@@ -18,6 +18,7 @@
 | [node-express-projects](https://github.com/Negnoo8080/node-express-projects) | Node.js and Express projects with MySQL and sessions |
 | [aws-cloud-labs](https://github.com/Negnoo8080/aws-cloud-labs) | AWS labs: EC2, custom VPC and S3 bucket policies |
 | [react-native-expo-apps](https://github.com/Negnoo8080/react-native-expo-apps) | React Native apps with forms and input validation |
+| [linux-bash-scripting](https://github.com/Negnoo8080/linux-bash-scripting) | Linux commands, permissions, users and groups, grep and a Bash menu script |
 
 #### Contact
 
