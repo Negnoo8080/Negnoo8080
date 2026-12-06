@@ -4,7 +4,7 @@
 
 ### Currently learning Google Cloud through Google Skills, with an eye on the Associate Cloud Engineer path.
 
-### Looking for a Summer 2027 co-op (May 2027) in the Greater Toronto Area.
+### Looking for a Summer 2027 co-op in the Greater Toronto Area.
 
 <br>
 
